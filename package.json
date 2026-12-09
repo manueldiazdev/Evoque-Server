@@ -1,0 +1,17 @@
+{
+  "name": "evoque-routine-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.14.0" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/main.js",
+    "pair": "node --env-file-if-exists=.env src/pair.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "busboy": "1.6.0",
+    "express": "5.3.0",
+    "sharp": "0.34.5"
+  }
+}
